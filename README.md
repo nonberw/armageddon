@@ -6,7 +6,7 @@
 [![MuJoCo](https://img.shields.io/badge/physics-MuJoCo-0b7285.svg)](https://mujoco.org)
 
 > Inverse kinematics for a 6-DoF robot arm, **from scratch**. No ikpy, no off-the-shelf solvers, no "there's a function for that in ROS".
-> Just NumPy, linear algebra and a healthy amount of suffering
+> Just NumPy, linear algebra and a healthy amount of suffering.
 
 ![demo](assets/demo.gif)
 
