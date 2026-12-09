@@ -8,6 +8,7 @@
 > Inverse kinematics for a 6-DoF robot arm, **from scratch**. No ikpy, no off-the-shelf solvers, no "there's a function for that in ROS".
 > Just NumPy, linear algebra and a healthy amount of suffering.
 
+
 ![demo](assets/demo.gif)
 
 *The arm chases a target along a figure-eight, re-solving IK every single frame. Error in the thousandths of a millimeter, ~0.7 ms per solve. Not edited. That's just the Jacobian doing its thing.*
